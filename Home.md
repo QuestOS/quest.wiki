@@ -14,24 +14,23 @@ When operating as a distributed system on a chip, in multi-/separation kernel mo
 Introduction to Quest
 =====================
 
-- [Quest Features](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Features.md)
-- [Quest History](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20History.md)
-- [Quest Source Tree](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Source%20Tree.md)
-
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Features.md" target="_blank">Quest Features</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20History.md" target="_blank">Quest History</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Source%20Tree.md" target="_blank">Quest Source Tree</a>
 
 Building and Debugging Quest
 ============================
 
-- [Configuring and Building Quest](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Configuring%20and%20Building%20Quest.md)
-- [Booting Quest from USB](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Booting%20Quest%20from%20USB.md)
-- [QuestV-Yocto SDK](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/QuestV-Yocto%20SDK.md)
-- [Debug Guide](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Debug%20Guide.md)
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Configuring%20and%20Building%20Quest.md" target="_blank">Configuring and Building Quest</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Booting%20Quest%20from%20USB.md" target="_blank">Booting Quest from USB</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/QuestV-Yocto%20SDK.md" target="_blank">QuestV-Yocto SDK</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Debug%20Guide.md" target="_blank">Debug Guide</a>
 
 Getting Started with Quest
 ==========================
 
-- [Quest Application Development](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Application%20Development.md)
-- [Quest API](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20API.md)
-- [VCPU API](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/VCPU%20API.md)
-- [Tuned Pipes API](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Tuned%20Pipes%20API.md)
-- [Shmcomm API](https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Shmcomm%20API.md)
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20Application%20Development.md" target="_blank">Quest Application Development</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Quest%20API.md" target="_blank">Quest API</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/VCPU%20API.md" target="_blank">VCPU API</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Tuned%20Pipes%20API.md" target="_blank">Tuned Pipes API</a>
+- <a href="https://github.com/QuestOS/SDK/blob/main/SDK-release/Docs/Shmcomm%20API.md" target="_blank">Shmcomm API</a>
